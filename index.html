@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medical Hospital Group — butun oilangiz uchun tibbiy xizmat</title>
+  <meta name="description" content="Medical Hospital Group: shifokor qabuli, laboratoriya, ultratovush, rentgen, MRT, KT va statsionar xizmatlari bir joyda. Onlayn qabulga yoziling.">
+  <meta name="theme-color" content="#0b3a82">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap&subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Ikonkalar -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24"><path d="M5 3v6a4 4 0 0 0 8 0V3M9 13v2a5 5 0 0 0 10 0v-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M7.5 15h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l2-6 4 12 3-9 2 3h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5M7 11.5a1.5 1.5 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="m10.5 20.5-7-7a4.95 4.95 0 0 1 7-7l7 7a4.95 4.95 0 0 1-7 7zM8.5 8.5l7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM20 20v-1.5a3.5 3.5 0 0 0-2.5-3.3M15.5 4.7a3.5 3.5 0 0 1 0 6.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Medical Hospital Group">
+    <img class="mark" src="assets/logo-mark.png" alt="" height="40">
+    <span><b>Medical</b> Hospital Group</span>
+  </a>
+  <nav class="links" aria-label="Asosiy menyu">
+    <a href="#xizmatlar">Xizmatlar</a>
+    <a href="#biz-haqimizda">Biz haqimizda</a>
+    <a href="#qanday">Qanday ishlaydi</a>
+    <a href="#savollar">Savollar</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+  <a class="btn btn-primary nav-cta" href="#yozilish">Qabulga yozilish</a>
+  <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="pill" data-reveal><svg><use href="#i-heart"/></svg> Sog'lig'ingiz — bizning ustuvor vazifamiz</span>
+        <h1 class="split">Bir joyda to'liq tibbiy xizmat — butun oilangiz uchun</h1>
+        <p data-reveal style="--d:.35s">Shifokor ko'rigidan tortib laboratoriya, ultratovush, rentgen, MRT va statsionargacha. Qabulga onlayn yoziling, biz sizga o'zimiz qo'ng'iroq qilamiz.</p>
+        <div class="hero-cta" data-reveal style="--d:.5s">
+          <a class="btn btn-primary btn-lg magnetic" href="#yozilish">Qabulga yozilish <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="#xizmatlar">Xizmatlarni ko'rish</a>
+        </div>
+        <ul class="trust" data-reveal style="--d:.65s">
+          <li><svg><use href="#i-shield"/></svg> Tajribali shifokorlar</li>
+          <li><svg><use href="#i-scan"/></svg> Zamonaviy diagnostika</li>
+          <li><svg><use href="#i-clock"/></svg> Qulay vaqtda qabul</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" id="heroVisual">
+        <div class="photo-frame">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1400&q=88" alt="Tabassum qilib turgan tibbiy xodim" width="700" height="860" fetchpriority="high">
+        </div>
+        <div class="float f1"><span class="ic"><svg><use href="#i-flask"/></svg></span><div><b>Laboratoriya</b><small>Tez va aniq tahlil</small></div></div>
+        <div class="float f2"><span class="ic"><svg><use href="#i-wave"/></svg></span><div><b>Ultratovush</b><small>Xavfsiz tekshiruv</small></div></div>
+        <div class="float f3"><span class="ic"><svg><use href="#i-bed"/></svg></span><div><b>Statsionar</b><small>Qulay palatalar</small></div></div>
+        <div class="ring" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yugurma qator -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Shifokor qabuli</span><i></i><span>Laboratoriya</span><i></i><span>Ultratovush</span><i></i><span>Rentgen</span><i></i><span>MRT</span><i></i><span>KT</span><i></i><span>Statsionar</span><i></i><span>Dorixona</span><i></i>
+      <span>Shifokor qabuli</span><i></i><span>Laboratoriya</span><i></i><span>Ultratovush</span><i></i><span>Rentgen</span><i></i><span>MRT</span><i></i><span>KT</span><i></i><span>Statsionar</span><i></i><span>Dorixona</span><i></i>
+    </div>
+  </div>
+
+  <!-- XIZMATLAR -->
+  <section class="section" id="xizmatlar">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <span class="eyebrow">Xizmatlarimiz</span>
+        <h2>Oilangiz uchun kerakli hamma narsa <em>bir joyda</em></h2>
+        <p>Turli shifoxonalarga qatnab yurishingiz shart emas: tekshiruv, tashxis va davolash bitta klinikada.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card" data-reveal data-service="Shifokor qabuli">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=900&q=85" alt="Shifokor bemorni ko'rikdan o'tkazmoqda"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-steth"/></svg></span><h3>Shifokor qabuli</h3><p>Mutaxassis ko'rigi, maslahat va davolash rejasi.</p><button class="more" data-pick="Shifokor qabuli">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.08s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85" alt="Zamonaviy laboratoriya"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-flask"/></svg></span><h3>Laboratoriya</h3><p>Qon va boshqa tahlillar, natija tez va aniq.</p><button class="more" data-pick="Laboratoriya">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.16s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=900&q=85" alt="Diagnostika xonasida shifokor"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-wave"/></svg></span><h3>Ultratovush (UTT)</h3><p>Ichki a'zolarni og'riqsiz va xavfsiz tekshirish.</p><button class="more" data-pick="Ultratovush (UTT)">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.24s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=900&q=85" alt="Rentgen surati"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-scan"/></svg></span><h3>Rentgen</h3><p>Suyak va o'pka holatini aniq tasvirda ko'rish.</p><button class="more" data-pick="Rentgen">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=900&q=85" alt="Miya modeli, MRT tekshiruvi"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-brain"/></svg></span><h3>MRT</h3><p>Yumshoq to'qimalarni batafsil ko'rsatadigan tekshiruv.</p><button class="more" data-pick="MRT">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.08s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=85" alt="Zamonaviy operatsiya xonasi"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-layers"/></svg></span><h3>KT</h3><p>Qatlamli tasvir orqali aniq tashxis qo'yish.</p><button class="more" data-pick="KT">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.16s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=900&q=85" alt="Toza va yorug' statsionar palata"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-bed"/></svg></span><h3>Statsionar</h3><p>Qulay palatalar va hamshiralar nazorati.</p><button class="more" data-pick="Statsionar">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+        <article class="card" data-reveal style="--d:.24s">
+          <div class="card-img"><img loading="lazy" src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=900&q=85" alt="Dorilar va stetoskop"></div>
+          <div class="card-body"><span class="ic"><svg><use href="#i-pill"/></svg></span><h3>Dorixona</h3><p>Shifokor yozgan dorilar klinikaning o'zida.</p><button class="more" data-pick="Dorixona">Yozilish <svg><use href="#i-arrow"/></svg></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIZ HAQIMIZDA -->
+  <section class="section about" id="biz-haqimizda">
+    <div class="wrap about-grid">
+      <div class="about-visual" data-reveal>
+        <div class="about-photo"><img loading="lazy" src="assets/clinic.jpg" alt="Medical Hospital Group klinikasi binosi"></div>
+        <div class="about-badge"><img class="mark big" src="assets/logo-mark.png" alt="" height="48"><span><b>Medical Hospital Group</b><small>Sizning klinikangiz</small></span></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow" data-reveal>Biz haqimizda</span>
+        <h2 data-reveal style="--d:.08s">Zamonaviy yondashuv — <em>yaxshiroq salomatlik</em></h2>
+        <p data-reveal style="--d:.16s">Medical Hospital Group — bemorga e'tibor beradigan klinika. Biz profilaktikadan tortib aniq tashxis va davolashgacha bo'lgan yo'lni sizga qulay va tushunarli qilamiz.</p>
+        <ul class="feats">
+          <li data-reveal style="--d:.2s"><span class="ic"><svg><use href="#i-users"/></svg></span><div><b>Tajribali mutaxassislar</b><p>Har bir yo'nalishda o'z sohasining shifokorlari.</p></div></li>
+          <li data-reveal style="--d:.28s"><span class="ic"><svg><use href="#i-scan"/></svg></span><div><b>Zamonaviy uskunalar</b><p>UTT, rentgen, MRT va KT — aniq tashxis uchun.</p></div></li>
+          <li data-reveal style="--d:.36s"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><b>Vaqtingiz qadrlanadi</b><p>Navbat va qabul vaqti oldindan kelishiladi.</p></div></li>
+          <li data-reveal style="--d:.44s"><span class="ic"><svg><use href="#i-heart"/></svg></span><div><b>G'amxo'r munosabat</b><p>Bemor va uning yaqinlariga hurmat bilan.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- QANDAY ISHLAYDI -->
+  <section class="section steps-sec" id="qanday">
+    <div class="wrap">
+      <header class="sec-head center" data-reveal>
+        <span class="eyebrow">Qanday ishlaydi</span>
+        <h2>Qabulga yozilish — <em>to'rt oddiy qadam</em></h2>
+      </header>
+      <ol class="steps" id="steps">
+        <li data-reveal><span class="num">1</span><h3>Ariza qoldiring</h3><p>Ism va telefon raqamingizni yozing. Bir daqiqa ham ketmaydi.</p></li>
+        <li data-reveal style="--d:.12s"><span class="num">2</span><h3>Biz qo'ng'iroq qilamiz</h3><p>Operator siz bilan bog'lanib, kerakli xizmatni aniqlaydi.</p></li>
+        <li data-reveal style="--d:.24s"><span class="num">3</span><h3>Vaqt va to'lovni kelishamiz</h3><p>Qulay vaqtni tanlaymiz, to'lovni kassada qilasiz.</p></li>
+        <li data-reveal style="--d:.36s"><span class="num">4</span><h3>Qabulga kelasiz</h3><p>Navbat kutmasdan shifokor qabuliga kirasiz.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- IMKONIYATLAR (qorong'i band) -->
+  <section class="dark-band">
+    <div class="wrap dark-grid">
+      <div data-reveal>
+        <span class="eyebrow light">Imkoniyatlar</span>
+        <h2>Aniq tashxis uchun <em>zamonaviy muhit</em></h2>
+        <p>Toza palatalar, jihozlangan laboratoriya va diagnostika xonalari. Sizga qulay va xotirjam bo'lishi uchun hamma narsa o'ylab qilingan.</p>
+        <a class="btn btn-light" href="#yozilish">Qabulga yozilish <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="mosaic">
+        <figure data-reveal><img loading="lazy" src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=800&q=85" alt="Palata"><figcaption>Palatalar</figcaption></figure>
+        <figure data-reveal style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=85" alt="Laboratoriya"><figcaption>Laboratoriya</figcaption></figure>
+        <figure data-reveal style="--d:.2s"><img loading="lazy" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=800&q=85" alt="Operatsiya"><figcaption>Operatsiya xonasi</figcaption></figure>
+        <figure data-reveal style="--d:.3s"><img loading="lazy" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=800&q=85" alt="Diagnostika"><figcaption>Diagnostika</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- QABULGA YOZILISH -->
+  <section class="section apply" id="yozilish">
+    <div class="wrap apply-grid">
+      <div class="apply-copy" data-reveal>
+        <span class="eyebrow">Onlayn ariza</span>
+        <h2>Qabulga <em>hoziroq yoziling</em></h2>
+        <p>Ma'lumotlaringizni qoldiring — operatorimiz siz bilan tez orada bog'lanib, qulay vaqtni kelishadi.</p>
+        <div class="apply-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=85" alt="G'amxo'rlik: shifokor bemorning qo'lini tutib turibdi"></div>
+      </div>
+
+      <form class="form" id="leadForm" novalidate data-reveal style="--d:.12s">
+        <div class="form-body">
+          <label class="field"><span>Ism-familiyangiz</span>
+            <input name="name" type="text" autocomplete="name" placeholder="Masalan: Aziza Karimova" maxlength="80" required>
+          </label>
+          <label class="field"><span>Telefon raqamingiz</span>
+            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" maxlength="19" required>
+          </label>
+          <label class="field"><span>Qaysi xizmat kerak?</span>
+            <select name="service">
+              <option value="">Hali aniq emas</option>
+              <option>Shifokor qabuli</option>
+              <option>Laboratoriya</option>
+              <option>Ultratovush (UTT)</option>
+              <option>Rentgen</option>
+              <option>MRT</option>
+              <option>KT</option>
+              <option>Statsionar</option>
+              <option>Dorixona</option>
+            </select>
+          </label>
+          <label class="field"><span>Izoh <em>(ixtiyoriy)</em></span>
+            <textarea name="message" rows="3" maxlength="500" placeholder="Nima bezovta qilmoqda yoki qulay vaqt…"></textarea>
+          </label>
+          <!-- Bot tuzog'i: odam ko'rmaydi -->
+          <div class="hp" aria-hidden="true"><label>Sayt<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <button class="btn btn-primary btn-lg block" type="submit" id="submitBtn"><span class="lbl">Ariza yuborish</span><span class="spin" aria-hidden="true"></span></button>
+          <p class="note">Yuborish orqali siz bilan bog'lanishimizga rozilik bildirasiz. Ma'lumotlaringiz uchinchi shaxslarga berilmaydi.</p>
+        </div>
+
+        <div class="success" id="success" hidden>
+          <svg class="tick" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none"/><path d="M14 27l8 8 16-17" fill="none"/></svg>
+          <h3>Arizangiz qabul qilindi!</h3>
+          <p>Rahmat! Operatorimiz tez orada siz bilan bog'lanadi.</p>
+          <button type="button" class="btn btn-ghost" id="again">Yana ariza yuborish</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- SAVOLLAR -->
+  <section class="section faq" id="savollar">
+    <div class="wrap faq-wrap">
+      <header class="sec-head" data-reveal>
+        <span class="eyebrow">Savollar</span>
+        <h2>Ko'p so'raladigan <em>savollar</em></h2>
+      </header>
+      <div class="acc" data-reveal style="--d:.1s">
+        <details><summary>Qabulga qanday yozilaman?</summary><p>Yuqoridagi formaga ism va telefon raqamingizni yozing. Operatorimiz siz bilan bog'lanib, vaqtni kelishadi.</p></details>
+        <details><summary>To'lovni qachon va qayerda qilaman?</summary><p>To'lov qabul kuni klinikaning kassasida amalga oshiriladi. Operator xizmat narxini oldindan aytadi.</p></details>
+        <details><summary>Shifokorni o'zim tanlay olamanmi?</summary><p>Ha. Operatorga qaysi mutaxassis kerakligini ayting, biz imkon qadar qulay vaqtni topamiz.</p></details>
+        <details><summary>Tahlil va tekshiruvlarga oldindan tayyorlanish kerakmi?</summary><p>Ba'zi tekshiruvlar uchun (masalan, ayrim tahlillar yoki UTT) tayyorgarlik kerak bo'ladi. Operator bu haqda qo'ng'iroq paytida aytib beradi.</p></details>
+        <details><summary>Bolalar uchun ham xizmat bormi?</summary><p>Ha, oilaning barcha a'zolari uchun. Qaysi yo'nalish kerakligini ariza izohida yozib qoldirishingiz mumkin.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" data-reveal>
+    <div class="wrap cta-in">
+      <div><h2>Salomatlik — kechiktirib bo'lmaydigan ish</h2><p>Bugun ariza qoldiring, biz sizga o'zimiz qo'ng'iroq qilamiz.</p></div>
+      <a class="btn btn-light btn-lg magnetic" href="#yozilish">Qabulga yozilish <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="aloqa">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><img class="mark" src="assets/logo-mark.png" alt="" height="40"><span><b>Medical</b> Hospital Group</span></a>
+      <p>Butun oilangiz uchun zamonaviy va g'amxo'r tibbiy xizmat.</p>
+    </div>
+    <div>
+      <h4>Bo'limlar</h4>
+      <a href="#xizmatlar">Xizmatlar</a>
+      <a href="#biz-haqimizda">Biz haqimizda</a>
+      <a href="#qanday">Qanday ishlaydi</a>
+      <a href="#savollar">Savollar</a>
+    </div>
+    <div>
+      <h4>Xizmatlar</h4>
+      <a href="#yozilish" data-pick="Shifokor qabuli">Shifokor qabuli</a>
+      <a href="#yozilish" data-pick="Laboratoriya">Laboratoriya</a>
+      <a href="#yozilish" data-pick="Ultratovush (UTT)">Ultratovush</a>
+      <a href="#yozilish" data-pick="MRT">MRT va KT</a>
+    </div>
+    <div id="contacts" class="contacts">
+      <h4>Aloqa</h4>
+      <a href="#yozilish">Onlayn ariza qoldirish</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom"><span>© <span id="year"></span> Medical Hospital Group. Barcha huquqlar himoyalangan.</span></div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
