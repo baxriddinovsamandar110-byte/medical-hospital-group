@@ -11,7 +11,7 @@
  * saytda ko'rinmaydi. To'ldirsangiz, avtomatik chiqadi.
  */
 window.CLINIC_CONFIG = {
-  crmUrl: "",
+  crmUrl: "https://medhos-crm.onrender.com",
   phone: "",          // masalan: "+998 90 123 45 67"
   address: "",        // masalan: "Toshkent sh., ... ko'chasi, 1-uy"
   hours: "",          // masalan: "Har kuni 08:00 – 20:00"
